@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laplace0xx.github.io/simonnungwa/sitemap.xml
