@@ -279,29 +279,30 @@ h1 {
 .socials {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px 22px;
-    margin: 34px 0 0;
+    gap: 6px 18px;
+    margin: 20px 0 0;
     padding: 0;
     list-style: none;
 }
 
 .socials a {
-    font-size: 14.5px;
-    font-weight: 500;
+    font-size: 13px;
+    font-weight: 400;
     text-decoration: none;
     color: var(--text);
+    opacity: 0.75;
 }
 
-.socials a:hover { color: var(--accent); }
+.socials a:hover { color: var(--accent); opacity: 1; }
 
 .resume-link {
     display: inline-flex;
     align-items: center;
     gap: 9px;
     margin-top: 30px;
-    padding: 11px 20px;
-    font-size: 14.5px;
-    font-weight: 500;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: 600;
     color: var(--bg);
     background: var(--accent);
     border-radius: 999px;
